@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable bluesky
+drawable edittext_border
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id BTAceptar
+id ETNombreFoto
+id btnDescargarImagen
+id btnHacerFoto
+id btnHilosSensores
+id btnVolver
+id imageView
+id imageViewResultado
+id ivImage
+id rootLayout
+id tvOrientation
+id tvResultado
+layout activity_aresultado
+layout activity_hilos_sensores
+layout activity_inicio
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Actividad21
+style Theme.Actividad21
+xml backup_rules
+xml data_extraction_rules
